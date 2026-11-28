@@ -111,7 +111,7 @@ def convert(x):
 def keras_convert(x: dict):
     return {k: keras.ops.convert_to_numpy(v) if v is not None else None for k,v in x.items()}
 
-weight = gm.ckpts.load_params(r'C:\Users\dutin\model\gemma-4-e2b-it\1')
+weight = gm.ckpts.load_params(r'YOUR_GEMMA_MODEL')
 print('w', weight.keys())
 
 weight = {'params': weight}
